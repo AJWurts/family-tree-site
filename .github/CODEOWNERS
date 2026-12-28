@@ -1,11 +1,17 @@
-# Only Alex can approve a pull request here.
+# Who has to approve a pull request here.
 #
-# This repository is generated output. The source, the data and the research all
-# live in a private repository, and pull requests belong there, not here. The
-# protection on this branch exists so that the public face of the tree cannot be
-# changed by anyone else.
+# This repository is generated output. The source, the data and the research live
+# in a private repository, and pull requests belong there, not here.
 #
-# A code owner must also have write access to the repository, or GitHub ignores
-# them and the required review can never be satisfied. Both accounts below are Alex.
+# CI can only tell you the tree is structurally sound. Whether the genealogy is
+# right is a judgement about sources, and somebody has to make it.
+#
+# @AJWurts and @ajwurts-verhum are both Alex.
+# @Alwurts is Alejandro Wurts, who is researching the Mexican branch of the family.
+#
+# Note how GitHub reads this: any ONE code owner's approval satisfies the
+# requirement, so everyone listed here can approve any change, not only changes
+# to their own part of the tree. A code owner must also have write access to the
+# repository, or GitHub ignores them and the required review can never be met.
 
-*       @AJWurts @ajwurts-verhum
+*       @AJWurts @ajwurts-verhum @Alwurts
